@@ -325,6 +325,18 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Du bist genug 💚",
+      "tone": "warm",
+      "player": "lennart",
+      "outcomes": [
+        {
+          "title": "Heute Abend gehört nur dir",
+          "message": "Guten Morgen, du. 💚\n\nDas war eine harte Woche, und ich hab gesehen, wie viel sie dich gekostet hat. Deshalb will ich heute mit dem Wichtigsten anfangen: Du bist genug. Genau so, wie du gerade bist, müde, angespannt, mit zu vielen Dingen im Kopf. Du musst dafür nichts leisten und nichts beweisen. Du bist es einfach wert.\n\nIch weiss, warum es so anstrengend war. Du schiebst Dinge voran und bekommst sie in Rekordzeit fertig. Das kostet Kraft, ja. Aber genau das ist es, woran sich die Leute bei dir erinnern: dass du es durchziehst, ruhig, gründlich und schneller, als es jemand für möglich gehalten hätte. Das ist kein Zufall, das bist du.\n\nUnd egal wie hart es wird: Ich bin da. Immer. Wenn du fertig bist, bin ich da. Wenn du nicht mehr kannst, bin ich da. Du trägst das nie allein.\n\nHeute Abend gehört dir. Ich hätte ein grosses Programm planen können, eine Überraschung, einen schicken Tisch. Hab ich bewusst nicht. Du sollst nichts anziehen müssen, nirgends sein müssen, nichts darstellen müssen. Nur du sein, in deinen bequemsten Sachen, mit mir. Wir kochen oder bestellen, was dir guttut, machen es uns gemütlich, und die Woche darf draussen bleiben.\n\nHalt heute noch durch, den Rest schaffst du. Danach fange ich dich auf.\n\nIch liebe dich. 💚"
+        }
+      ]
     }
   ]
 }
