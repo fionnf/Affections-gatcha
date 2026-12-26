@@ -342,6 +342,72 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "label": "Packliste Irland ☘️",
+      "tone": "warm",
+      "player": "lennart",
+      "outcomes": [
+        {
+          "title": "Deine Packliste für Irland",
+          "message": "Guten Morgen, du. ☘️\n\nAm Montag geht es los, und ich kann kaum still sitzen. Ich freu mich so sehr darauf, dich endlich in die Arme zu nehmen und dir meine kleinen geheimen Ecken in Irland zu zeigen. Orte, die es in keinem Reiseführer gibt, nur bei mir.\n\nDamit du nichts vergisst, hier deine Packliste. Haken dran, wenn es im Koffer ist. 🧳",
+          "token": "💚",
+          "items": [
+            {
+              "title": "Wanderschuhe 🥾",
+              "text": "Irland ist grün, weil es regnet, und die schönsten Wege sind matschig. Deine Schuhe sollen mit."
+            },
+            {
+              "title": "Warme Socken 🧦",
+              "text": "Für kalte Füsse, Pubabende und den Moment, wenn du dich bei mir ans Bein kuschelst."
+            },
+            {
+              "title": "Normale Socken 🧦",
+              "text": "Für alle anderen Tage. Lieber ein Paar zu viel als eins zu wenig."
+            },
+            {
+              "title": "Ein Fleece 🧥",
+              "text": "Der Wind hier meint es ernst. Und wenn nicht, hab ich ja mich zum Wärmen."
+            },
+            {
+              "title": "Klamotten für alles 👕",
+              "text": "Pulli, Hose, Jacke, Zwiebellook. Es gibt hier an einem Tag Sonne, Wind und Regen, meistens in dieser Reihenfolge."
+            },
+            {
+              "title": "Badesachen 🩳",
+              "text": "Ja, wirklich. Ich hab da ein, zwei Plätze am Wasser für dich, und die sind es wert, kalt zu sein."
+            },
+            {
+              "title": "Deine Kamera 📷",
+              "text": "Für alles, was du siehst. Und für mich, wenn ich nicht hinschaue.",
+              "figure": "kamera"
+            },
+            {
+              "title": "Deine Filmkamera 🎞️",
+              "text": "Mit einem vollen Film. Die Bilder von uns beiden in Irland will ich später in der Hand halten.",
+              "figure": "kamera"
+            },
+            {
+              "title": "Gute Vibes ✨",
+              "text": "Das Wichtigste. Bring nur dich mit, den Rest regeln wir zwei."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "label": "Nur für dich 💚",
+      "tone": "warm",
+      "player": "lennart",
+      "outcomes": [
+        {
+          "title": "Mein Lieblingsmensch",
+          "message": "Guten Morgen, mein Lennart. 💚\n\nIch will dir heute einfach sagen, wie gern ich dich hab. Nicht wegen etwas, das du getan hast, sondern einfach so.\n\nIch mag dein Lachen, wenn es dich überrascht. Ich mag, wie du ruhig wirst, wenn du etwas richtig machen willst. Ich mag, wie du dich an mich kuschelst, als wäre da genau dein Platz. Und das ist er. 🧸\n\nDu bist mein Lieblingsmensch. Mein Zuhause, egal in welchem Land. Wenn ich an dich denke, wird alles in mir ein bisschen weicher und ein bisschen heller.\n\nIch bin so froh, dass es dich gibt, und dass ich dich haben darf. Du bedeutest mir mehr, als in diese kleine Kapsel passt.\n\nIch liebe dich, so sehr. 💚🌙✨",
+          "token": "💚"
+        }
+      ]
     }
   ]
 }
