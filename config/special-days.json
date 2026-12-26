@@ -398,14 +398,36 @@
     },
     {
       "date": "2026-12-27",
-      "label": "Nur für dich 💚",
+      "label": "Mein Lieblingsmensch 🧸",
       "tone": "warm",
       "player": "lennart",
       "outcomes": [
         {
           "title": "Mein Lieblingsmensch",
-          "message": "Guten Morgen, mein Lennart. 💚\n\nIch will dir heute einfach sagen, wie gern ich dich hab. Nicht wegen etwas, das du getan hast, sondern einfach so.\n\nIch mag dein Lachen, wenn es dich überrascht. Ich mag, wie du ruhig wirst, wenn du etwas richtig machen willst. Ich mag, wie du dich an mich kuschelst, als wäre da genau dein Platz. Und das ist er. 🧸\n\nDu bist mein Lieblingsmensch. Mein Zuhause, egal in welchem Land. Wenn ich an dich denke, wird alles in mir ein bisschen weicher und ein bisschen heller.\n\nIch bin so froh, dass es dich gibt, und dass ich dich haben darf. Du bedeutest mir mehr, als in diese kleine Kapsel passt.\n\nIch liebe dich, so sehr. 💚🌙✨",
-          "token": "💚"
+          "message": "Guten Morgen, mein kleiner Lennart. 🧸💚\n\nHeute gibt es keinen Plan, keine Aufgabe und kein Rätsel. Nur eine Kapsel voll mit dir, weil ich dich so unfassbar gern hab.\n\nHier sind ein paar der tausend Gründe. Es sind viel mehr, aber mehr passt nicht auf den Bildschirm.\n\nDu bist mein Zuhause, egal in welchem Land. Ich liebe dich so sehr. 🌙💚",
+          "token": "💚",
+          "items": [
+            {
+              "title": "Dein Lachen 🥹",
+              "text": "Wenn es dich selbst überrascht und du kurz die Nase kraus ziehst. Ich sammle diese Momente wie andere Muscheln."
+            },
+            {
+              "title": "Deine Ruhe 🌿",
+              "text": "Du machst Dinge gründlich und leise, und neben dir wird alles ein bisschen leichter."
+            },
+            {
+              "title": "Dein Kuschelplatz 🧸",
+              "text": "Genau dort, an mir, mit dem Kopf auf meiner Schulter. Der Platz war immer deiner, ich hab ihn nur warmgehalten."
+            },
+            {
+              "title": "Dein Herz 💚",
+              "text": "Es ist so gross und so weich, und du merkst es oft selbst nicht. Ich merke es jeden Tag."
+            },
+            {
+              "title": "Du, einfach du ✨",
+              "text": "Müde, albern, ernst, hungrig, egal. Ich mag dich in jeder Version, und am meisten in meinen Armen."
+            }
+          ]
         }
       ]
     }
