@@ -404,7 +404,7 @@
       "outcomes": [
         {
           "title": "Mein Lieblingsmensch",
-          "message": "Guten Morgen, mein kleiner Lennart. 🧸💚\n\nHeute gibt es keinen Plan, keine Aufgabe und kein Rätsel. Nur eine Kapsel voll mit dir, weil ich dich so unfassbar gern hab.\n\nHier sind ein paar der tausend Gründe. Es sind viel mehr, aber mehr passt nicht auf den Bildschirm.\n\nDu bist mein Zuhause, egal in welchem Land. Ich liebe dich so sehr. 🌙💚",
+          "message": "Guten Morgen, mein kleiner Lennart. 🧸💚\n\nHeute gibt es keinen Plan, keine Aufgabe und kein Rätsel. Nur eine Kapsel voll mit dir, weil ich dich so unfassbar gern hab.\n\nHier sind ein paar der tausend Gründe. Es sind viel mehr, aber mehr passt nicht auf den Bildschirm.",
           "token": "💚",
           "items": [
             {
@@ -426,6 +426,10 @@
             {
               "title": "Du, einfach du ✨",
               "text": "Müde, albern, ernst, hungrig, egal. Ich mag dich in jeder Version, und am meisten in meinen Armen."
+            },
+            {
+              "title": "Und zum Schluss 💌",
+              "text": "Du bist mein Zuhause, egal in welchem Land. Ich liebe dich so sehr. 🌙💚"
             }
           ]
         }
