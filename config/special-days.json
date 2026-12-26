@@ -345,13 +345,13 @@
     },
     {
       "date": "2026-12-26",
-      "label": "Packliste Irland ☘️",
+      "label": "Packliste Irland ☘️💚",
       "tone": "warm",
       "player": "lennart",
       "outcomes": [
         {
           "title": "Deine Packliste für Irland",
-          "message": "Guten Morgen, du. ☘️\n\nAm Montag geht es los, und ich kann kaum still sitzen. Ich freu mich so sehr darauf, dich endlich in die Arme zu nehmen und dir meine kleinen geheimen Ecken in Irland zu zeigen. Orte, die es in keinem Reiseführer gibt, nur bei mir.\n\nDamit du nichts vergisst, hier deine Packliste. Haken dran, wenn es im Koffer ist. 🧳",
+          "message": "Guten Morgen, mein Lennart. ☘️🧸\n\nAm Montag geht es los, und ich kann kaum still sitzen. Ich freu mich so sehr darauf, dich in die Arme zu nehmen und dir meine kleinen geheimen Ecken in Irland zu zeigen. Orte, die es in keinem Reiseführer gibt, nur bei mir.\n\nErst deine Packliste, Haken dran, wenn es im Koffer ist. Und ganz unten wartet noch etwas, das nicht in den Koffer muss. 🧳💚",
           "token": "💚",
           "items": [
             {
@@ -391,22 +391,11 @@
             {
               "title": "Gute Vibes ✨",
               "text": "Das Wichtigste. Bring nur dich mit, den Rest regeln wir zwei."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "label": "Mein Lieblingsmensch 🧸",
-      "tone": "warm",
-      "player": "lennart",
-      "outcomes": [
-        {
-          "title": "Mein Lieblingsmensch",
-          "message": "Guten Morgen, mein kleiner Lennart. 🧸💚\n\nHeute gibt es keinen Plan, keine Aufgabe und kein Rätsel. Nur eine Kapsel voll mit dir, weil ich dich so unfassbar gern hab.\n\nHier sind ein paar der tausend Gründe. Es sind viel mehr, aber mehr passt nicht auf den Bildschirm.",
-          "token": "💚",
-          "items": [
+            },
+            {
+              "title": "Und jetzt etwas fürs Herz 🧸",
+              "text": "Das nimmst du nicht im Koffer mit, das hast du schon. Ein paar der tausend Gründe, warum ich dich so gern hab:"
+            },
             {
               "title": "Dein Lachen 🥹",
               "text": "Wenn es dich selbst überrascht und du kurz die Nase kraus ziehst. Ich sammle diese Momente wie andere Muscheln."
