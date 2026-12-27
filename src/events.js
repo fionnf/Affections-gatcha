@@ -47,6 +47,12 @@ export function setActiveTab(tab) {
     try { foldCardIntoVerlauf(state.todaysPull); } catch (_e) {}
   }
   state.activeTab = tab;
+  mount.dataset.agView = tab;
+  try {
+    const d = mount.querySelector("[data-ag-topbar-date]");
+    const names = { history: "Verlauf", lieblinge: "Lieblinge", berge: "Berge", licht: "Licht" };
+    if (d) d.dataset.agName = names[tab] || "";
+  } catch (_e) {}
   const tabs = mount.querySelectorAll("[data-ag-tab]");
   tabs.forEach((node) => {
     const isActive = node.dataset.agTab === tab;

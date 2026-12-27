@@ -3115,6 +3115,13 @@ body{
       .ag-machine-wrap>svg{transform:scale(1.45);transform-origin:50% 50%}
       .ag-chips{justify-content:flex-start}
       .ag-tabs{display:none!important}
+      /* Other tabs: no big machine, just the header bar and the panel. */
+      [data-ag-view]:not([data-ag-view="today"]) .ag-hero{display:none}
+      [data-ag-view]:not([data-ag-view="today"]) .ag-topbar{padding-bottom:6px}
+      [data-ag-view]:not([data-ag-view="today"]) .ag-topbar-date{font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:2rem;letter-spacing:0;text-transform:none;color:#fff3d6}
+      [data-ag-view]:not([data-ag-view="today"]) .ag-topbar-date::after{content:attr(data-ag-name)}
+      [data-ag-view]:not([data-ag-view="today"]) .ag-topbar-date{font-size:0}
+      [data-ag-view]:not([data-ag-view="today"]) .ag-topbar-date::after{font-size:2rem;font-family:'Fraunces',Georgia,serif;font-style:italic;color:#ffd58a}
       [data-ag-panel-today] .ag-knob{box-shadow:0 0 0 5px rgba(255,213,138,.35),0 0 28px rgba(255,213,138,.25),inset 0 -6px 12px rgba(0,0,0,.18)!important;background:radial-gradient(circle at 40% 30%,#fffaf0,#f3e3bd)!important}
       [data-ag-panel-today] .ag-draw-card{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding-top:0}
       [data-ag-panel-today] .ag-draw-meta{display:none}
