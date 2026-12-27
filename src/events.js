@@ -25,6 +25,8 @@ import { lightCandle, blowOut, candleLit } from "./kerze.js";
 import { bindPinch, flyCardToStar } from "./kneifen.js";
 import { emojiForTone } from "./pull.js";
 import { openSkincarePanel, closeSkincarePanel } from "./skincare.js";
+import { openKalenderPanel, closeKalenderPanel, bindKalender } from "./kalender.js";
+import { bindTag } from "./tag.js";
 import { renderBergePanel, addGipfelEntry, updateGipfelEntry, bindBergeEvents, invalidateGipfelMap } from "./berge.js";
 import { openBaerlauchGame, closeBaerlauchGame } from "./baerlauch.js";
 import { openGesprachPanel, closeGesprachPanel, showNextGesprach, sendGesprachToWhatsApp, openQuestPanel, closeQuestPanel, handleQuestPhoto, openLetter, closeLetter } from "./extras.js";
@@ -1314,6 +1316,14 @@ export function bindEvents() {
     if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openSkincarePanel(); }
   });
   $("#ag-skincare-close")?.addEventListener("click", closeSkincarePanel);
+
+  $("#ag-btn-kalender")?.addEventListener("click", openKalenderPanel);
+  $("#ag-btn-kalender")?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openKalenderPanel(); }
+  });
+  $("#ag-kalender-close")?.addEventListener("click", closeKalenderPanel);
+  bindKalender();
+  bindTag();
 
   $("#ag-btn-stimmung")?.addEventListener("click", openStimmungPanel);
   $("#ag-btn-stimmung")?.addEventListener("keydown", (e) => {

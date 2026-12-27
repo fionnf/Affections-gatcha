@@ -2316,6 +2316,14 @@ export function hydrateCopy() {
       }
     }
 
+    if (chip.toLowerCase().includes("kalender")) {
+      li.id = "ag-btn-kalender";
+      li.tabIndex = 0;
+      li.setAttribute("role", "button");
+      li.setAttribute("aria-label", "Kalender öffnen");
+      li.classList.add("ag-chip-clickable");
+    }
+
     if (chip.toLowerCase().includes("stimmung")) {
       li.id = "ag-btn-stimmung";
       li.tabIndex = 0;

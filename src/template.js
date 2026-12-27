@@ -341,6 +341,14 @@ export const html = `
             <div id="ag-skincare-body"></div>
           </section>
 
+          <section class="ag-card ag-mini-panel" id="ag-kalender-panel" hidden>
+            <div class="ag-mini-head">
+              <span class="ag-badge">Kalender 📅</span>
+              <button class="ag-secondary" type="button" id="ag-kalender-close">✕</button>
+            </div>
+            <div id="ag-kalender-body"></div>
+          </section>
+
           <section class="ag-card ag-mini-panel" id="ag-stimmung-panel" hidden>
             <div class="ag-mini-head">
               <span class="ag-badge">Stimmung 🎨</span>
@@ -452,6 +460,18 @@ export const html = `
                 <span class="ag-memory-text" data-ag-memory-text></span>
               </div>
             </article>
+
+            <div class="ag-card ag-tag-card" data-ag-tag-card>
+              <p class="ag-wish-label">Wie war dein Tag?</p>
+              <div class="ag-tag-row" role="group" aria-label="Wie war dein Tag?">
+                <button class="ag-tag-mood" type="button" data-ag-tag-mood="0" aria-label="Schwer">😫</button>
+                <button class="ag-tag-mood" type="button" data-ag-tag-mood="1" aria-label="Nicht so gut">😕</button>
+                <button class="ag-tag-mood" type="button" data-ag-tag-mood="2" aria-label="Okay">🙂</button>
+                <button class="ag-tag-mood" type="button" data-ag-tag-mood="3" aria-label="Gut">😊</button>
+                <button class="ag-tag-mood" type="button" data-ag-tag-mood="4" aria-label="Wunderbar">🥰</button>
+              </div>
+              <p class="ag-wish-note ag-tag-note" data-ag-tag-note></p>
+            </div>
 
             <div class="ag-card ag-hug-card" data-ag-hug-card>
               <div class="ag-hug-row">

@@ -3061,6 +3061,42 @@ body{
       .ag-liste-item .ag-kurs-title{margin:0 0 6px;font-size:1.12rem}
       .ag-liste-item .ag-kurs-figure{margin:0 0 10px}
       .ag-liste-text{margin:0;font-size:.95rem;line-height:1.5;color:var(--ag-text)}
+
+      /* ── Kalender ── */
+      #ag-kalender-panel{padding-top:14px;padding-bottom:16px}
+      .ag-kal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+      .ag-kal-month{margin:0;font-size:1.25rem;font-weight:500;color:var(--ag-text)}
+      .ag-kal-nav{width:38px;height:38px;border-radius:50%;border:1px solid var(--ag-border);background:transparent;color:var(--ag-muted);font-size:1.3rem;line-height:1;cursor:pointer}
+      .ag-kal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+      .ag-kal-dw{font-size:.62rem;letter-spacing:.08em;color:var(--ag-muted)}
+      .ag-kal-d{aspect-ratio:1;border-radius:11px;display:grid;place-items:center;font-size:.8rem;color:var(--ag-muted);background:rgba(255,255,255,.04)}
+      .ag-kal-blank{background:none}
+      .ag-kal-d.is-trip{background:rgba(255,213,138,.18);color:var(--ag-gold);box-shadow:inset 0 0 0 1px rgba(255,213,138,.35)}
+      .ag-kal-d.is-today{box-shadow:inset 0 0 0 1.5px var(--ag-gold);color:var(--ag-text)}
+      .ag-kal-list{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+      .ag-kal-item{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.05)}
+      .ag-kal-title{margin:0;font-size:1rem;font-weight:500;color:var(--ag-text)}
+      .ag-kal-note{margin:2px 0 0;font-size:.78rem;color:var(--ag-muted);line-height:1.35}
+      .ag-kal-when{flex:0 0 auto;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ag-gold);border:1px solid rgba(255,213,138,.4);border-radius:99px;padding:5px 10px;white-space:nowrap}
+      .ag-kal-empty{font-size:.85rem;color:var(--ag-muted);text-align:center;padding:8px}
+      /* ── Wie war dein Tag? ── */
+      .ag-tag-row{display:flex;justify-content:space-between;gap:6px;margin:8px 0 6px}
+      .ag-tag-mood{flex:1;min-width:0;height:48px;border-radius:16px;border:1px solid var(--ag-border);background:rgba(255,255,255,.04);font-size:1.5rem;line-height:1;cursor:pointer;transition:transform .15s var(--ag-ease),background .15s}
+      .ag-tag-mood:active{transform:scale(.92)}
+      .ag-tag-mood.is-on{background:rgba(255,213,138,.2);border-color:rgba(255,213,138,.55);transform:scale(1.06)}
+      .ag-tag-note{margin:4px 0 0;min-height:1.2em}
+
+      /* ── Waldlicht: one calmer, more golden skin over the whole app ── */
+      .ag-chips{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}
+      .ag-chips::-webkit-scrollbar{display:none}
+      .ag-chips li{flex:0 0 auto;white-space:nowrap}
+      .ag-widget h1,.ag-widget #ag-title{background:linear-gradient(180deg,#fff6df,#ffd58a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+      .ag-card{border-color:rgba(190,255,220,.12)!important;background-image:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0))}
+      .ag-bottomnav{background:rgba(10,28,21,.84)!important;border:1px solid rgba(190,255,220,.16)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+      .ag-bottomnav-btn.is-active{color:#ffd58a}
+      .ag-bottomnav-btn.is-active .ag-bottomnav-btn-label{color:#ffd58a}
+      .ag-nav-pill{background:linear-gradient(rgba(255,213,138,.18),rgba(255,213,138,.07))!important;box-shadow:inset 0 0 0 1px rgba(255,213,138,.28)!important}
+      .ag-badge{color:#ffd58a!important;border-color:rgba(255,213,138,.38)!important}
     `;
 
 export function injectStyles() {

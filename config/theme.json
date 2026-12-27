@@ -3,7 +3,7 @@
     "machineName": "Affektions-Gacha",
     "displayNameDefault": "Lennart",
     "fromName": "Fionn",
-    "titleTemplate": "{name}s Affektions-Gacha",
+    "titleTemplate": "Gacha",
     "kicker": "Einmal pro Tag",
     "intro": "Eine kleine Maschine für Wege, Essen, schöne Orte und sehr unzuverlässige Preise.",
     "buttonIdle": "Kapsel ziehen",
@@ -63,6 +63,7 @@
     "Gespräch",
     "Glossar",
     "Stimmung",
-    "Skincare"
+    "Skincare",
+    "Kalender"
   ]
 }

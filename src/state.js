@@ -8,6 +8,7 @@ export const state = {
   quest: null,
   push: null,
   skincare: null,        // config/skincare.json, or null when absent
+  kalender: null,        // config/kalender.json, or null when absent
   todaysPull: null,
   activeTab: "today",
   revealed: false,

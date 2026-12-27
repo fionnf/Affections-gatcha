@@ -174,7 +174,7 @@ function validateConfig(config, facts = loadRuntimeFacts()) {
     assert(typeof theme.brand.machineName === "string" && theme.brand.machineName, "brand.machineName is required.");
     assert(typeof theme.brand.displayNameDefault === "string" && theme.brand.displayNameDefault, "brand.displayNameDefault is required.");
     assert(typeof theme.brand.fromName === "string" && theme.brand.fromName, "brand.fromName is required.");
-    assert(typeof theme.brand.titleTemplate === "string" && theme.brand.titleTemplate.includes("{name}"), "brand.titleTemplate should include {name}.");
+    assert(typeof theme.brand.titleTemplate === "string", "brand.titleTemplate should be a string.");
   }
 
   assert(typeof theme.secret === "string" && theme.secret.length >= 24, "theme.secret should be at least 24 characters.");

@@ -38,7 +38,7 @@ export async function init() {
   injectStyles();
   renderShell();
   try {
-    const [theme, outcomes, photos, specialDays, wishInbox, backup, quest, push, skincare] = await Promise.all([
+    const [theme, outcomes, photos, specialDays, wishInbox, backup, quest, push, skincare, kalender] = await Promise.all([
       fetchJson("config/theme.json"),
       fetchJson("config/outcomes.json"),
       fetchJson("config/photos.json", defaultPhotos),
@@ -47,7 +47,8 @@ export async function init() {
       fetchJson("config/backup.json", { enabled: false, endpointUrl: "" }),
       fetchJson("config/quest.json", { enabled: false }),
       fetchJson("config/push.json", { enabled: false }),
-      fetchJson("config/skincare.json").catch(() => null)
+      fetchJson("config/skincare.json").catch(() => null),
+      fetchJson("config/kalender.json").catch(() => null)
     ]);
     state.theme = theme;
     state.outcomes = outcomes;
@@ -62,6 +63,7 @@ export async function init() {
     // null when the file is absent — renderChips hides the chip rather than
     // offering one that opens an empty panel.
     state.skincare = skincare && typeof skincare === "object" ? skincare : null;
+    state.kalender = kalender && typeof kalender === "object" ? kalender : null;
     applyTheme(theme);
     applySpecialDayColors(getPreviewDay() || dateKeyInTimezone(theme.timezone));
     restoreStimmung();
