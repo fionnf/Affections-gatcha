@@ -3,7 +3,7 @@ import { state, mount, $ } from "./state.js";
 import { getToken, dateKeyInTimezone, clockReached, pinMatches, isWordPin, safeUrl, seededRandom, getPreviewDay, isVoucherEntry } from "./utils.js";
 import { readHistory, writeHistory, readFavorites, writeFavorites, readTokens, resetToken, readQuestState, isPinUnlocked, persistPinUnlock, isPinRemembered, rememberPinUnlock, isMilestoneSeen, markMilestoneSeen, freikarteCount, markQuestBestanden, setBeweisUrl, setReaction, setWeather, freshWishReply, markWishReplyShown, latestWishReply } from "./storage.js";
 import { uploadBeweis } from "./beweis.js";
-import { computeStreak, streakInfo, boostedCategories, streakRestoreAvailable, streakRestoresLeft, writeStreakCache, readStreakRestore, writeStreakRestore, readVacations, removeVacation } from "./streak.js";
+import { computeStreak, realPulls, streakInfo, boostedCategories, streakRestoreAvailable, streakRestoresLeft, writeStreakCache, readStreakRestore, writeStreakRestore, readVacations, removeVacation } from "./streak.js";
 import { fetchJson } from "./sync.js";
 import { triggerConfetti } from "./confetti.js";
 import { setCapsuleTone, emojiForTone } from "./pull.js";
@@ -1849,8 +1849,11 @@ function renderHistoryTally(allEntries) {
   if (!el) return;
   if (historyFilter !== "all" || !allEntries.length) { el.hidden = true; return; }
 
-  const total = allEntries.length;
-  const first = allEntries[allEntries.length - 1]?.day;
+  // Counted from real pulls only: one per day, no Streak-Retter placeholders.
+  const real = realPulls(allEntries, getToken());
+  if (!real.length) { el.hidden = true; return; }
+  const total = real.length;
+  const first = real.map((e) => e.day).sort()[0];
   let since = "";
   if (first) {
     try {

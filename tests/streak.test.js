@@ -4,7 +4,7 @@ import { setupBrowserEnv, TEST_SECRET } from "./helpers.js";
 
 const env = setupBrowserEnv("?player=lennart");
 const { state } = await import("../src/state.js");
-const { computeStreak, boostedCategories, pickWeightedWithStreak, historyBalancedCategories, addVacation, removeVacation, readVacations, streakRestoreGapDay } = await import("../src/streak.js");
+const { computeStreak, boostedCategories, pickWeightedWithStreak, historyBalancedCategories, addVacation, removeVacation, realPulls, readVacations, streakRestoreGapDay } = await import("../src/streak.js");
 const { writeHistory, writeStreakCache, writeSyncedStreak } = await import("../src/storage.js");
 const { dateKeyInTimezone } = await import("../src/utils.js");
 
@@ -151,4 +151,34 @@ test("a holiday longer than sixty days is refused, and reversed bounds are toler
   assert.equal(addVacation("2026-01-01", "2026-12-31"), null);
   const v = addVacation("2026-10-10", "2026-10-03");
   assert.deepEqual(v, { from: "2026-10-03", to: "2026-10-10" });
+});
+
+test("a Streak-Retter day keeps the run alive but does not count as a pull", () => {
+  writeHistory([
+    { day: zurichDay(0), token: "lennart", categoryId: "common", title: "A", message: "m" },
+    { day: zurichDay(-1), token: "lennart", categoryId: "niete", title: "Streak gerettet", message: "m", restored: true },
+    { day: zurichDay(-2), token: "lennart", categoryId: "common", title: "B", message: "m" },
+  ]);
+  assert.equal(computeStreak(), 2, "two real pulls, the gap between them mended");
+});
+
+test("realPulls counts one capsule per day, own token, no placeholders", () => {
+  const rows = [
+    { day: zurichDay(0), token: "lennart", title: "A" },
+    { day: zurichDay(0), token: "lennart", title: "A again (second phone)" },
+    { day: zurichDay(-1), token: "lennart", title: "gerettet", restored: true },
+    { day: zurichDay(-2), token: "fionn", title: "F" },
+    { day: zurichDay(-3), token: "lennart", title: "B" },
+  ];
+  assert.deepEqual(realPulls(rows, "lennart").map((e) => e.day).sort(), [zurichDay(-3), zurichDay(0)].sort());
+});
+
+test("a pull made on another phone counts once its history is synced in", () => {
+  // The sheet sync merges rows by day|token into the local history, so the
+  // streak just reads the merged log, whichever phone wrote each day.
+  writeHistory([0, -1, -2].map((off) => ({
+    day: zurichDay(off), token: "lennart", categoryId: "common", title: `T${off}`, message: "m",
+    revealedAt: Date.now() - off * 86400000,
+  })));
+  assert.equal(computeStreak(), 3);
 });

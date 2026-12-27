@@ -43,13 +43,35 @@ export function isVacationDay(dayKey) {
   return readVacations().some((v) => dayKey >= v.from && dayKey <= v.to);
 }
 
+// The real pulls of one player: one per day, however many phones or rows
+// wrote it, and never a Streak-Retter placeholder. This is the only thing
+// the streak and the "Kapseln geöffnet" total are counted from. The history
+// is merged across phones by the sheet sync, so a pull made on any phone
+// counts once the others have synced.
+export function realPulls(history, token) {
+  const byDay = new Map();
+  for (const e of history || []) {
+    if (!e || e.token !== token || e.restored) continue;
+    if (!byDay.has(e.day)) byDay.set(e.day, e);
+  }
+  return Array.from(byDay.values());
+}
+
+// Days a Streak-Retter filled in: they keep the run alive, but they are not
+// capsules anyone opened, so they bridge without counting.
+function restoredDays(history, token) {
+  return new Set((history || []).filter((e) => e && e.token === token && e.restored).map((e) => e.day));
+}
+
 export function computeStreak() {
   const token = getToken();
-  const history = readHistory().filter((e) => e.token === token);
+  const all = readHistory();
+  const history = realPulls(all, token);
+  const restored = restoredDays(all, token);
   // No history at all means a fresh device before its first sync — the
   // last number the sheet knew is a better placeholder than 0 for the few
   // seconds until the log arrives and this recomputes from it.
-  if (!history.length) return Math.max(readStreakCache(), readSyncedStreak());
+  if (!all.some((e) => e && e.token === token)) return Math.max(readStreakCache(), readSyncedStreak());
   const tz = state.theme?.timezone || "UTC";
   const today = dateKeyInTimezone(tz);
   const pulledDays = new Set(history.map((e) => e.day));
@@ -58,7 +80,7 @@ export function computeStreak() {
   let cur = new Date(Date.UTC(y, m - 1, d));
 
   let dayKey = today;
-  if (!pulledDays.has(dayKey)) {
+  if (!pulledDays.has(dayKey) && !restored.has(dayKey)) {
     cur.setUTCDate(cur.getUTCDate() - 1);
     dayKey = cur.toISOString().slice(0, 10);
   }
@@ -66,7 +88,7 @@ export function computeStreak() {
   let streak = 0;
   // Holiday days bridge the run without counting: a fortnight away is not
   // fourteen pulls, but it is not a broken streak either.
-  while (pulledDays.has(dayKey) || isVacationDay(dayKey)) {
+  while (pulledDays.has(dayKey) || restored.has(dayKey) || isVacationDay(dayKey)) {
     if (pulledDays.has(dayKey)) streak++;
     cur.setUTCDate(cur.getUTCDate() - 1);
     dayKey = cur.toISOString().slice(0, 10);
