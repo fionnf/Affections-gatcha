@@ -8,6 +8,11 @@ export function injectFonts() {
   link.rel = "stylesheet";
   link.href = "https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=boska@400,500,700&display=swap";
   document.head.appendChild(link);
+  const g = document.createElement("link");
+  g.dataset.agFonts = "true";
+  g.rel = "stylesheet";
+  g.href = "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&display=swap";
+  document.head.appendChild(g);
 }
 
 export function applyTheme(theme) {

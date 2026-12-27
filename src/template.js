@@ -152,6 +152,10 @@ export const html = `
           ${sceneSvg()}
           <div class="ag-stage-veil" aria-hidden="true"></div>
           <div class="ag-shell">
+            <div class="ag-topbar">
+              <span class="ag-topbar-date" data-ag-topbar-date></span>
+              <span class="ag-topbar-score" data-ag-topbar-score><span>🔥 <b data-ag-score-streak>0</b></span><span>💚 <b data-ag-score-total>0</b></span></span>
+            </div>
             <header class="ag-hero">
               <div class="ag-machine-wrap">
                 ${machineSvg()}

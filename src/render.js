@@ -203,6 +203,17 @@ export function renderStreak() {
   }
 
   renderStreakRestore();
+  renderTopbar(streak);
+}
+
+// Waldlicht header: today's date and the two numbers that matter, always visible.
+function renderTopbar(streak) {
+  try {
+    const d = $("[data-ag-topbar-date]");
+    if (d) d.textContent = new Intl.DateTimeFormat("de-CH", { weekday: "long", day: "numeric", month: "short", timeZone: state.theme?.timezone || "Europe/Zurich" }).format(new Date());
+    const s = $("[data-ag-score-streak]"); if (s) s.textContent = String(streak);
+    const t = $("[data-ag-score-total]"); if (t) t.textContent = String(realPulls(readHistory(), getToken()).length);
+  } catch (_e) {}
 }
 
 export function renderStreakRestore() {

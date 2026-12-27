@@ -3097,6 +3097,27 @@ body{
       .ag-bottomnav-btn.is-active .ag-bottomnav-btn-label{color:#ffd58a}
       .ag-nav-pill{background:linear-gradient(rgba(255,213,138,.18),rgba(255,213,138,.07))!important;box-shadow:inset 0 0 0 1px rgba(255,213,138,.28)!important}
       .ag-badge{color:#ffd58a!important;border-color:rgba(255,213,138,.38)!important}
+
+      /* ── Waldlicht Heute: no card around the machine, one calm column ── */
+      .ag-topbar{display:flex;justify-content:space-between;align-items:center;padding:4px 2px 12px}
+      .ag-topbar-date{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:#8fcfa8}
+      .ag-topbar-score{display:flex;gap:12px;font-size:.85rem;color:#fff3d6;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.07)}
+      .ag-topbar-score b{font-weight:600}
+      .ag-stage{background:none!important;border:0!important;box-shadow:none!important;overflow:visible}
+      .ag-widget .ag-stage{border:0!important;box-shadow:none!important}
+      .ag-scene,.ag-stage-veil,.ag-kicker,.ag-intro{display:none!important}
+      .ag-hero{text-align:center}
+      .ag-copy{text-align:center}
+      .ag-copy h1{font-family:'Fraunces','Boska',Georgia,serif;font-style:italic;font-weight:400;font-size:2.2rem;margin:10px 0 2px}
+      .ag-copy h1::after{content:"Eine Kapsel. Ein Tag.";display:block;font-size:1rem;font-weight:400;color:#bcd9c8;-webkit-text-fill-color:#bcd9c8;margin-top:4px}
+      .ag-copy h1,.ag-copy h1::after{letter-spacing:0!important;word-spacing:.05em}
+      .ag-machine-wrap{border-radius:50%!important;overflow:hidden;aspect-ratio:1;max-width:260px;margin:0 auto;box-shadow:inset 0 0 0 1px rgba(190,255,220,.25),0 0 60px rgba(120,220,160,.12)}
+      .ag-machine-wrap>svg{transform:scale(1.45);transform-origin:50% 50%}
+      .ag-chips{justify-content:flex-start}
+      .ag-tabs{display:none!important}
+      [data-ag-panel-today] .ag-knob{box-shadow:0 0 0 5px rgba(255,213,138,.35),0 0 28px rgba(255,213,138,.25),inset 0 -6px 12px rgba(0,0,0,.18)!important;background:radial-gradient(circle at 40% 30%,#fffaf0,#f3e3bd)!important}
+      [data-ag-panel-today] .ag-draw-card{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding-top:0}
+      [data-ag-panel-today] .ag-draw-meta{display:none}
     `;
 
 export function injectStyles() {
