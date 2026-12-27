@@ -2327,6 +2327,15 @@ export function hydrateCopy() {
       }
     }
 
+    for (const [word, id] of [["zukunft", "ag-btn-zukunft"], ["challenge", "ag-btn-challenge"]]) {
+      if (chip.toLowerCase().includes(word)) {
+        li.id = id;
+        li.tabIndex = 0;
+        li.setAttribute("role", "button");
+        li.classList.add("ag-chip-clickable");
+      }
+    }
+
     if (chip.toLowerCase().includes("kalender")) {
       li.id = "ag-btn-kalender";
       li.tabIndex = 0;

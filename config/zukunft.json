@@ -1,0 +1,11 @@
+{
+  "intro": "Karten für unsere Zukunft. Fionn legt welche vor, du kannst eigene dazulegen. Sie sind für uns beide.",
+  "cards": [
+    { "title": "Eine grosse Reise", "text": "Wohin soll die grosse Reise gehen, von der wir noch Jahre erzählen? Ein Ort, ein Monat, kein Zeitdruck." },
+    { "title": "Unser Zuhause", "text": "Ein Zuhause, das wir zusammen gestalten dürfen. Welche Ecke ist dir am wichtigsten?" },
+    { "title": "Ein gemeinsames Projekt", "text": "Etwas, das wir nur zu zweit bauen können. Ein Garten, ein Fotobuch, ein kleines Business, ein Haus am Wasser." },
+    { "title": "Fünf Jahre", "text": "In fünf Jahren sitzen wir irgendwo und schauen auf heute zurück. Was soll dann passiert sein?" },
+    { "title": "Eine Tradition", "text": "Etwas, das wir jedes Jahr am selben Tag tun, egal wo wir sind." },
+    { "title": "Ein Abenteuer", "text": "Etwas, vor dem wir beide ein bisschen Respekt haben und es trotzdem tun." }
+  ]
+}

@@ -36,6 +36,17 @@ function writeTag(mood) {
   try { window.localStorage.setItem(TAG_KEY, JSON.stringify({ day: today(), mood })); } catch (_e) {}
 }
 
+// Sends one answer to Fionn through the same endpoint as reactions.
+export function postAnswer(prompt, answer) {
+  try {
+    const cfg = state.backup;
+    if (!cfg || !cfg.enabled || !cfg.endpointUrl) return;
+    const body = JSON.stringify({ type: "prompt-answer", token: getToken(), day: today(), prompt, answer });
+    const opts = { method: "POST", mode: "cors", credentials: "omit", cache: "no-store", headers: { "Content-Type": "text/plain;charset=utf-8" }, body };
+    fetch(cfg.endpointUrl, opts).catch(() => { fetch(cfg.endpointUrl, { ...opts, mode: "no-cors" }).catch(() => {}); });
+  } catch (_e) {}
+}
+
 function sendTag(mood) {
   try {
     const cfg = state.backup;

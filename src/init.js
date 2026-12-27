@@ -38,7 +38,7 @@ export async function init() {
   injectStyles();
   renderShell();
   try {
-    const [theme, outcomes, photos, specialDays, wishInbox, backup, quest, push, skincare, kalender] = await Promise.all([
+    const [theme, outcomes, photos, specialDays, wishInbox, backup, quest, push, skincare, kalender, zukunft, challenges] = await Promise.all([
       fetchJson("config/theme.json"),
       fetchJson("config/outcomes.json"),
       fetchJson("config/photos.json", defaultPhotos),
@@ -48,7 +48,9 @@ export async function init() {
       fetchJson("config/quest.json", { enabled: false }),
       fetchJson("config/push.json", { enabled: false }),
       fetchJson("config/skincare.json").catch(() => null),
-      fetchJson("config/kalender.json").catch(() => null)
+      fetchJson("config/kalender.json").catch(() => null),
+      fetchJson("config/zukunft.json").catch(() => null),
+      fetchJson("config/challenges.json").catch(() => null)
     ]);
     state.theme = theme;
     state.outcomes = outcomes;
@@ -64,6 +66,8 @@ export async function init() {
     // offering one that opens an empty panel.
     state.skincare = skincare && typeof skincare === "object" ? skincare : null;
     state.kalender = kalender && typeof kalender === "object" ? kalender : null;
+    state.zukunft = zukunft && typeof zukunft === "object" ? zukunft : null;
+    state.challenges = challenges && typeof challenges === "object" ? challenges : null;
     applyTheme(theme);
     applySpecialDayColors(getPreviewDay() || dateKeyInTimezone(theme.timezone));
     restoreStimmung();

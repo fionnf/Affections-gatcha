@@ -345,6 +345,22 @@ export const html = `
             <div id="ag-skincare-body"></div>
           </section>
 
+          <section class="ag-card ag-mini-panel" id="ag-zukunft-panel" hidden>
+            <div class="ag-mini-head">
+              <span class="ag-badge">Zukunft 🌱</span>
+              <button class="ag-secondary" type="button" id="ag-zukunft-close">✕</button>
+            </div>
+            <div id="ag-zukunft-body"></div>
+          </section>
+
+          <section class="ag-card ag-mini-panel" id="ag-challenge-panel" hidden>
+            <div class="ag-mini-head">
+              <span class="ag-badge">Challenge 🏁</span>
+              <button class="ag-secondary" type="button" id="ag-challenge-close">✕</button>
+            </div>
+            <div id="ag-challenge-body"></div>
+          </section>
+
           <section class="ag-card ag-mini-panel" id="ag-kalender-panel" hidden>
             <div class="ag-mini-head">
               <span class="ag-badge">Kalender 📅</span>

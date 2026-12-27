@@ -27,6 +27,8 @@ import { emojiForTone } from "./pull.js";
 import { openSkincarePanel, closeSkincarePanel } from "./skincare.js";
 import { openKalenderPanel, closeKalenderPanel, bindKalender } from "./kalender.js";
 import { bindTag } from "./tag.js";
+import { openZukunftPanel, closeZukunftPanel, bindZukunft } from "./zukunft.js";
+import { openChallengePanel, closeChallengePanel, bindChallenge } from "./challenge.js";
 import { renderBergePanel, addGipfelEntry, updateGipfelEntry, bindBergeEvents, invalidateGipfelMap } from "./berge.js";
 import { openBaerlauchGame, closeBaerlauchGame } from "./baerlauch.js";
 import { openGesprachPanel, closeGesprachPanel, showNextGesprach, sendGesprachToWhatsApp, openQuestPanel, closeQuestPanel, handleQuestPhoto, openLetter, closeLetter } from "./extras.js";
@@ -1329,6 +1331,14 @@ export function bindEvents() {
   });
   $("#ag-kalender-close")?.addEventListener("click", closeKalenderPanel);
   bindKalender();
+  for (const [id, open] of [["#ag-btn-zukunft", openZukunftPanel], ["#ag-btn-challenge", openChallengePanel]]) {
+    $(id)?.addEventListener("click", open);
+    $(id)?.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+  }
+  $("#ag-zukunft-close")?.addEventListener("click", closeZukunftPanel);
+  $("#ag-challenge-close")?.addEventListener("click", closeChallengePanel);
+  bindZukunft();
+  bindChallenge();
   bindTag();
 
   $("#ag-btn-stimmung")?.addEventListener("click", openStimmungPanel);

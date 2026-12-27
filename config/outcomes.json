@@ -2121,6 +2121,66 @@
           "title": "Date-Credit: Brief-Nachmittag",
           "message": "Wir setzen uns hin und schreiben uns gegenseitig einen Brief. Gelesen wird erst zu Hause.",
           "voucher": true
+        },
+        {
+          "title": "Lennarts Wahl, Fionns Regel: Film",
+          "message": "Lennart wählt einen Film. Fionn legt eine Regel fest: kein Trailer, kein Ratespiel vorher. Danach schreibt jeder einen Satz Urteil auf, bevor wir reden.",
+          "voucher": true
+        },
+        {
+          "title": "Lennarts Wahl, Fionns Regel: Essen",
+          "message": "Lennart wählt ein Land, Fionn kocht etwas daraus, das er noch nie gemacht hat. Fehler sind Teil des Programms.",
+          "voucher": true
+        },
+        {
+          "title": "Lennarts Wahl, Fionns Regel: Ausflug",
+          "message": "Lennart wählt einen Ort auf der Karte, den wir noch nie besucht haben. Fionn plant nichts, wir fahren einfach los.",
+          "voucher": true
+        },
+        {
+          "title": "Brief von Hand",
+          "message": "Fionn schreibt dir einen Brief mit der Hand. Kein Handy, keine Vorlage. Du bekommst ihn, wenn du es am wenigsten erwartest.",
+          "voucher": true
+        },
+        {
+          "title": "Dein Lied, mein Mut",
+          "message": "Fionn lernt oder nimmt ein Lied auf, das du aussuchst. Es wird vermutlich nicht perfekt. Genau deshalb.",
+          "voucher": true
+        },
+        {
+          "title": "Der Tag, den wir nachstellen",
+          "message": "Ein Tag, den du aussuchst, aus unserer gemeinsamen Zeit. Wir stellen ihn so gut es geht nach, gleicher Ort, gleiches Essen.",
+          "voucher": true
+        },
+        {
+          "title": "Zehn Fragen",
+          "message": "Zehn Fragen, die wir sonst nie stellen. Du darfst die erste wählen, ich die zweite, und so weiter. Antworten sind ehrlich, nicht klug.",
+          "voucher": true
+        },
+        {
+          "title": "Eine Stunde, nur Lennart",
+          "message": "Eine ganze Stunde, in der Fionn nur zuhört. Kein Rat, keine Lösung, nur zuhören, es sei denn, du fragst.",
+          "voucher": true
+        },
+        {
+          "title": "Nachbau eines Traums",
+          "message": "Du erzählst mir einen Traum von dir, gross oder klein, und wir bauen einen ersten kleinen Schritt dazu. Noch diese Woche.",
+          "voucher": true
+        },
+        {
+          "title": "Rollentausch",
+          "message": "Einen Tag lang macht Fionn alles so, wie Lennart es gewohnt ist: Morgenroutine, Kaffee, Tempo. Lennart darf alles kommentieren.",
+          "voucher": true
+        },
+        {
+          "title": "Ohne Handy bis zum Abend",
+          "message": "Ein Tag, an dem wir beide das Handy weglegen. Wir sehen, was passiert, wenn wir uns nur gegenseitig haben.",
+          "voucher": true
+        },
+        {
+          "title": "Einmal grosse Planung",
+          "message": "Wir setzen uns einen Abend hin und planen eine Reise im nächsten Jahr. Nicht buchen, nur träumen, mit Karte und Tee.",
+          "voucher": true
         }
       ]
     },

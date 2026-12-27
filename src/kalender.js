@@ -55,7 +55,10 @@ function rangeLabel(e) {
 export function renderKalender() {
   const body = document.getElementById("ag-kalender-body");
   if (!body) return;
-  const events = validEvents(state.kalender);
+  const fromChallenges = (state.challenges && Array.isArray(state.challenges.challenges) ? state.challenges.challenges : [])
+    .filter((c) => c && c.title && c.start && c.end)
+    .map((c) => ({ date: c.start, end: c.end, title: c.title + " 🏁", note: "Challenge für zwei" }));
+  const events = validEvents({ events: ((state.kalender && state.kalender.events) || []).concat(fromChallenges) });
   const tz = (state.theme && state.theme.timezone) || "Europe/Zurich";
   const today = dateKeyInTimezone(tz);
   if (viewYear === null) {

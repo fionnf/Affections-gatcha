@@ -101,7 +101,27 @@ export const GESPRACH_QUESTIONS = [
   "Welche Ecke von Zürich fühlt sich am meisten nach uns an?",
   "Was ist ein Wunsch, der dir zu klein vorkommt, um ihn auszusprechen?",
   "Wenn du einen Tag aus unserem ersten Monat noch einmal haben könntest: welchen?",
-  "Was glaubst du, worüber wir in einem Jahr lachen werden, das uns heute noch ernst vorkommt?"
+  "Was glaubst du, worüber wir in einem Jahr lachen werden, das uns heute noch ernst vorkommt?",
+  "Was wünschst du dir von uns in fünf Jahren? Und was soll sich bis dahin bloss nicht ändern?",
+  "Wo wohnen wir in fünf Jahren, und wie sieht ein ganz normaler Dienstag dort aus?",
+  "Was ist ein Traum von dir, den du noch nie jemandem erzählt hast?",
+  "Wovor hast du manchmal Angst, wenn du an uns denkst, und wie könnte ich dir dabei helfen?",
+  "Was ist etwas, das ich tue, und du hast mir nie gesagt, wie sehr du es liebst?",
+  "Was hat sich zwischen uns am meisten verändert, seit wir uns kennen, und was findest du daran schön?",
+  "Welche Rolle sollen Reisen in unserem Leben spielen? Wo soll die grosse Reise hingehen?",
+  "Wenn Geld und Zeit keine Rolle spielten: Was würden wir ein ganzes Jahr lang zusammen machen?",
+  "Was brauchst du von mir, wenn es dir schlecht geht, und was hilft dir gar nicht, auch wenn ich es gut meine?",
+  "Was möchtest du, dass wir in zehn Jahren über diese Zeit erzählen?",
+  "Welches Projekt könnten wir zusammen starten, nur weil wir es wollen?",
+  "Was ist dir in einer Beziehung wichtiger geworden, seit du älter bist?",
+  "Wann hast du dich bei mir zuletzt richtig gesehen gefühlt?",
+  "Was wäre ein guter Weg, wie wir Streit schneller beenden?",
+  "Welche Gewohnheit von uns sollten wir nie aufgeben, auch wenn der Alltag voller wird?",
+  "Was möchtest du noch lernen, und wie kann ich dich dabei unterstützen?",
+  "Welches Ritual fehlt uns noch? Jeden Sonntag, jeden Monat, jedes Jahr?",
+  "Wie stellst du dir unser Zuhause vor, wenn wir es ganz frei gestalten dürfen?",
+  "Was war der mutigste Schritt, den du für uns gegangen bist?",
+  "Was ist etwas, das du an dir selbst in der Beziehung verändern möchtest?"
 ];
 
 export const LETTER_FALLBACKS = [

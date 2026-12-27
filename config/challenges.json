@@ -1,0 +1,43 @@
+{
+  "challenges": [
+    {
+      "id": "fotoserie",
+      "title": "Ein Ort, vier Wochen",
+      "intro": "Wir fotografieren denselben Ort jede Woche, jedes Mal zusammen. Am Ende haben wir eine Serie, die nur wir verstehen.",
+      "start": "2027-01-05",
+      "end": "2027-02-01",
+      "steps": [
+        "Ort aussuchen und das erste Foto machen",
+        "Gleicher Ort, anderes Licht oder anderes Wetter",
+        "Gleicher Ort, eine Person im Bild, die andere fotografiert",
+        "Alle Fotos nebeneinanderlegen und die Serie benennen"
+      ]
+    },
+    {
+      "id": "kochen",
+      "title": "Vier Länder, vier Abende",
+      "intro": "Jede Woche ein Land. Ein Gericht, das keiner von uns kennt, gemeinsam gekocht und bewertet.",
+      "start": "2027-02-02",
+      "end": "2027-03-01",
+      "steps": [
+        "Land 1 wählen, Rezept finden, einkaufen, kochen",
+        "Land 2, diesmal wählt der andere",
+        "Land 3, mit Musik aus dem Land",
+        "Land 4, ein Menü aus zwei Gängen, und wir geben Noten"
+      ]
+    },
+    {
+      "id": "briefe",
+      "title": "Briefe ohne Anlass",
+      "intro": "Vier Wochen lang schreiben wir uns jeden Sonntag einen kurzen, echten Brief. Von Hand, ohne Anlass.",
+      "start": "2027-03-08",
+      "end": "2027-04-04",
+      "steps": [
+        "Erster Brief: Was ich an dir mag, das ich nie gesagt habe",
+        "Zweiter Brief: Eine Erinnerung, die ich nie vergessen will",
+        "Dritter Brief: Was ich mir für uns wünsche",
+        "Vierter Brief: Dank für diese vier Wochen"
+      ]
+    }
+  ]
+}
